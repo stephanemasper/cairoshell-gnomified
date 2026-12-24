@@ -27,6 +27,15 @@
                     Width="Auto"
                     x:Name="CairoMenuBar">
             <Menu Style="{StaticResource CairoMenuBarMainContainerStyle}">
+				<MenuItem Header="{Binding Path=(l10n:DisplayString.sActivitiesMenu)}"
+		              ItemContainerStyle="{StaticResource CairoMenuItemContainerStyle}"
+		              TextBlock.FontWeight="SemiBold"
+		              StaysOpenOnClick="True"
+		              SubmenuOpened="ActivitiesView_Opened"
+		              MouseEnter="ActivitiesView_Opened"
+		              Name="ActivitiesMenu">
+					<MenuItem />
+				</MenuItem>
                 <MenuItem Style="{StaticResource CairoMenuItemCairoMenuStyle}"
                           Name="CairoMenu"
 						  SubmenuOpened="CairoMenu_Opened">
@@ -61,6 +70,19 @@
 				</MenuItem>
             </Menu>
         </StackPanel>
+        <StackPanel Orientation="Horizontal"
+                    DockPanel.Dock="Right"
+                    VerticalAlignment="Top"
+                    Height="24"
+					HorizontalAlignment="Center"
+                    x:Name="MenuClock"
+                    Margin="0,0,0,0">
+			    <MenuItem Header="{Binding Path=(l10n:DisplayString.sPlacesMenu)}"
+			      Name="Clock"
+			      TextBlock.FontWeight="SemiBold">
+				    <MenuItem />
+			</MenuItem>
+		</StackPanel>
         <StackPanel Orientation="Horizontal"
                     DockPanel.Dock="Right"
                     VerticalAlignment="Top"

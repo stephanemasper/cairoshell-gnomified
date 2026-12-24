@@ -7,6 +7,7 @@ namespace CairoDesktop.Common.Localization
         public static Dictionary<string, string> en_US = new Dictionary<string, string>
         {
             { "sProgramsMenu", "Programs" },
+            { "sActivitiesMenu", "Activities" },
             { "sPlacesMenu", "Places" },
             { "sCairoMenu_AboutCairo", "About Cairo" },
             { "sCairoMenu_CheckForUpdates", "Check for updates" },
@@ -320,6 +321,7 @@ namespace CairoDesktop.Common.Localization
         public static Dictionary<string, string> pt_BR = new Dictionary<string, string>
         {
             { "sProgramsMenu", "Programas"},
+            { "sActivitiesMenu", "Atividades" },
             { "sPlacesMenu", "Lugares"},
             { "sCairoMenu_AboutCairo", "Sobre o Cairo"},
             { "sCairoMenu_CheckForUpdates", "Verificar atualizações"},
@@ -587,6 +589,7 @@ namespace CairoDesktop.Common.Localization
         public static Dictionary<string, string> sv_SE = new Dictionary<string, string>
         {
             { "sProgramsMenu", "Program" },
+            { "sActivitiesMenu", "Aktiviteter" },
             { "sPlacesMenu", "Platser" },
             { "sCairoMenu_AboutCairo", "Om Cairo" },
             { "sCairoMenu_CheckForUpdates", "Sök efter uppdateringar" },
@@ -807,6 +810,7 @@ namespace CairoDesktop.Common.Localization
         public static Dictionary<string, string> fr_FR = new Dictionary<string, string>
         {
             { "sProgramsMenu", "Applications" },
+            { "sActivitiesMenu", "Activités" },
             { "sPlacesMenu", "Dossiers" },
             { "sCairoMenu_AboutCairo", "À propos de Cairo" },
             { "sCairoMenu_CheckForUpdates", "Rechercher des mises à jour" },
@@ -1027,6 +1031,7 @@ namespace CairoDesktop.Common.Localization
         public static Dictionary<string, string> it_IT = new Dictionary<string, string>
         {
             { "sProgramsMenu", "Programmi" },
+            { "sActivitiesMenu", "Attività" },
             { "sPlacesMenu", "Cartelle" },
             { "sCairoMenu_AboutCairo", "Informazioni su Cairo" },
             { "sCairoMenu_CheckForUpdates", "Ricerca aggiornamenti" },
@@ -1322,6 +1327,7 @@ namespace CairoDesktop.Common.Localization
         public static Dictionary<string, string> zh_CN = new Dictionary<string, string>
         {
             { "sProgramsMenu", "程序" },
+            { "sActivitiesMenu", "活动" },
             { "sPlacesMenu", "位置" },
             { "sCairoMenu_AboutCairo", "关于 Cairo" },
             { "sCairoMenu_CheckForUpdates", "检查更新" },
@@ -1624,6 +1630,7 @@ namespace CairoDesktop.Common.Localization
         public static Dictionary<string, string> zh_TW = new Dictionary<string, string>
         {
             { "sProgramsMenu", "應用程式" },
+            { "sActivitiesMenu", "活动" },
             { "sPlacesMenu", "釘選位置" },
             { "sCairoMenu_AboutCairo", "關於 Cairo" },
             { "sCairoMenu_CheckForUpdates", "檢查更新" },
@@ -1927,6 +1934,7 @@ namespace CairoDesktop.Common.Localization
         public static Dictionary<string, string> cs_CZ = new Dictionary<string, string>
         {
             { "sProgramsMenu", "Programy" },
+            { "sActivitiesMenu", "Aktivity" },
             { "sPlacesMenu", "Místa" },
             { "sCairoMenu_AboutCairo", "O Cairo" },
             { "sCairoMenu_CheckForUpdates", "Kontrola aktualizací" },
@@ -2147,6 +2155,7 @@ namespace CairoDesktop.Common.Localization
         public static Dictionary<string, string> de_DE = new Dictionary<string, string>
         {
             { "sProgramsMenu", "Programme" },
+            { "sActivitiesMenu", "Aktivitäten" },
             { "sPlacesMenu", "Orte" },
             { "sCairoMenu_AboutCairo", "Über Cairo" },
             { "sCairoMenu_CheckForUpdates", "Auf Updates prüfen" },
@@ -2460,6 +2469,7 @@ namespace CairoDesktop.Common.Localization
         public static Dictionary<string, string> es_ES = new Dictionary<string, string>
         {
             { "sProgramsMenu", "Programas" },
+            { "sActivitiesMenu", "Actividades" },
             { "sPlacesMenu", "Lugares" },
             { "sCairoMenu_AboutCairo", "Acerca de Cairo" },
             { "sCairoMenu_CheckForUpdates", "Comprobar actualizaciones" },
@@ -2758,6 +2768,7 @@ namespace CairoDesktop.Common.Localization
         public static Dictionary<string, string> nl_NL = new Dictionary<string, string>
         {
             { "sProgramsMenu", "Programma's" },
+            { "sActivitiesMenu", "Activiteiten" },
             { "sPlacesMenu", "Locaties" },
             { "sCairoMenu_AboutCairo", "Over Cairo" },
             { "sCairoMenu_CheckForUpdates", "Controleer op updates" },
@@ -2979,6 +2990,7 @@ namespace CairoDesktop.Common.Localization
         public static Dictionary<string, string> ru_RU = new Dictionary<string, string>
         {
             { "sProgramsMenu", "Программы" },
+            { "sActivitiesMenu", "деятельность" },
             { "sPlacesMenu", "Места" },
             { "sCairoMenu_AboutCairo", "О Cairo" },
             { "sCairoMenu_CheckForUpdates", "Проверить обновления" },
@@ -3278,6 +3290,7 @@ namespace CairoDesktop.Common.Localization
         public static Dictionary<string, string> pl_PL = new Dictionary<string, string>
         {
             { "sProgramsMenu", "Programy" },
+            { "sActivities", "Działania" },
             { "sPlacesMenu", "Miejsca" },
             { "sCairoMenu_AboutCairo", "O Cairo" },
             { "sCairoMenu_CheckForUpdates", "Sprawdź aktualizacje" },
@@ -3547,6 +3560,7 @@ namespace CairoDesktop.Common.Localization
         public static Dictionary<string, string> tr_TR = new Dictionary<string, string>
         {
             { "sProgramsMenu", "Programlar" },
+            { "sActivitiesMenu", "Etkinlikler" },
             { "sPlacesMenu", "Yerler" },
             { "sCairoMenu_AboutCairo", "Cairo Hakkında" },
             { "sCairoMenu_CheckForUpdates", "Güncellemeleri kontrol et" },
@@ -3832,6 +3846,7 @@ namespace CairoDesktop.Common.Localization
         public static Dictionary<string, string> ko_KR = new Dictionary<string, string>
         {
             { "sProgramsMenu", "프로그램" },
+            { "sActivitiesMenu", "활동" },
             { "sPlacesMenu", "이동" },
             { "sCairoMenu_AboutCairo", "Cairo에 대하여" },
             { "sCairoMenu_CheckForUpdates", "새로운 업데이트 확인" },
@@ -4118,6 +4133,7 @@ namespace CairoDesktop.Common.Localization
         public static Dictionary<string, string> hu_HU = new Dictionary<string, string>
         {
             { "sProgramsMenu", "Programok" },
+            { "sActivitiesMenu", "Tevékenységek" },
             { "sPlacesMenu", "Helyek" },
             { "sCairoMenu_AboutCairo", "A Cairo-ról" },
             { "sCairoMenu_CheckForUpdates", "Frissítések keresése" },
@@ -4408,6 +4424,7 @@ namespace CairoDesktop.Common.Localization
 		public static Dictionary<string, string> sl_SI = new Dictionary<string, string>
         {
             { "sProgramsMenu", "Programi" },
+            { "sActivitiesMenu", "Dejavnosti" },
             { "sPlacesMenu", "Kraji" },
             { "sCairoMenu_AboutCairo", "O Cairu" },
             { "sCairoMenu_CheckForUpdates", "Preveri za posodobitvami" },
@@ -4714,6 +4731,7 @@ namespace CairoDesktop.Common.Localization
         public static Dictionary<string, string> nb_NO = new Dictionary<string, string>
         {
             { "sProgramsMenu", "Programmer" },
+            { "sActivitiesMenu", "Aktiviteter" },
             { "sPlacesMenu", "Steder" },
             { "sCairoMenu_AboutCairo", "Om Cairo" },
             { "sCairoMenu_CheckForUpdates", "Se etter oppdateringer" },

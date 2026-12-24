@@ -2,25 +2,26 @@ using CairoDesktop.AppGrabber;
 using CairoDesktop.Application.Interfaces;
 using CairoDesktop.Application.Structs;
 using CairoDesktop.Common;
-using ManagedShell;
-using System;
-using System.ComponentModel;
-using System.Linq;
-using System.Windows;
-using System.Windows.Controls;
-using System.Windows.Input;
 using CairoDesktop.Infrastructure.ObjectModel;
+using CairoDesktop.Infrastructure.Services;
+using ManagedShell;
 using ManagedShell.AppBar;
+using ManagedShell.Common.Enums;
 using ManagedShell.Common.Helpers;
 using ManagedShell.Common.Logging;
 using ManagedShell.Interop;
-using ManagedShell.Common.Enums;
-using NativeMethods = ManagedShell.Interop.NativeMethods;
-using System.Windows.Threading;
 using ManagedShell.ShellFolders;
 using Microsoft.Extensions.Hosting;
-using CairoDesktop.Infrastructure.Services;
+using System;
 using System.Collections.Generic;
+using System.ComponentModel;
+using System.Linq;
+using System.Runtime.InteropServices;
+using System.Windows;
+using System.Windows.Controls;
+using System.Windows.Input;
+using System.Windows.Threading;
+using NativeMethods = ManagedShell.Interop.NativeMethods;
 
 namespace CairoDesktop.MenuBar
 {
@@ -39,6 +40,19 @@ namespace CairoDesktop.MenuBar
         private bool isCairoMenuInitialized;
         private bool isPlacesMenuInitialized;
         private MenuBarShadow shadow;
+
+        // Import the user32.dll library
+        [DllImport("user32.dll")]
+        public static extern void keybd_event(byte bVk, byte bScan, uint dwFlags, UIntPtr dwExtraInfo);
+
+        // Constants for key states
+        public const int KEYEVENTF_KEYDOWN = 0x0000;
+        public const int KEYEVENTF_KEYUP = 0x0002;
+
+        // Virtual key codes
+        public const byte VK_LWIN = 0x5B; // Left Windows key
+        public const byte VK_TAB = 0x09;  // Tab key
+
 
         public MenuBar(ICairoApplication cairoApplication, AppBarEventService appBarEventService, ShellManager shellManager, IWindowManager windowManager, IHost host, IAppGrabber appGrabber, IApplicationUpdateService applicationUpdateService, ISettingsUIService settingsUiService, ICommandService commandService, Settings settings, AppBarScreen screen, AppBarEdge edge, AppBarMode mode) : base(cairoApplication, shellManager, windowManager, screen, edge, mode, 23)
         {
@@ -78,7 +92,7 @@ namespace CairoDesktop.MenuBar
 
         private void setupPlacesMenu()
         {
-            PlacesMenu.Visibility = _settings.EnablePlacesMenu ? Visibility.Visible : Visibility.Collapsed;
+            PlacesMenu.Visibility = Visibility.Collapsed;
         }
 
         private void SetupMenuBarExtensions()
@@ -99,6 +113,22 @@ namespace CairoDesktop.MenuBar
                     ShellLogger.Error($"Unable to start UserControl menu bar extension due to exception in {ex.TargetSite?.Module}: {ex.Message}");
                 }
             }
+        }
+
+        private void ActivitiesView_Opened(object sender, RoutedEventArgs e)
+        {
+            // Press the Win key
+            keybd_event(VK_LWIN, 0, KEYEVENTF_KEYDOWN, UIntPtr.Zero);
+
+            // Press the Tab key
+            keybd_event(VK_TAB, 0, KEYEVENTF_KEYDOWN, UIntPtr.Zero);
+
+            // Release the Tab key
+            keybd_event(VK_TAB, 0, KEYEVENTF_KEYUP, UIntPtr.Zero);
+
+            // Release the Win key
+            keybd_event(VK_LWIN, 0, KEYEVENTF_KEYUP, UIntPtr.Zero);
+
         }
 
         private void StopMenuBarExtensions()

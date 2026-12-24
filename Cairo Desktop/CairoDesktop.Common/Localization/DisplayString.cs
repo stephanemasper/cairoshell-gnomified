@@ -134,6 +134,8 @@ namespace CairoDesktop.Common.Localization
 
         public static string sProgramsMenu => getString();
 
+        public static string sActivitiesMenu => getString();
+
         public static string sPlacesMenu => getString();
 
         public static string sCairoMenu_AboutCairo => getString();
