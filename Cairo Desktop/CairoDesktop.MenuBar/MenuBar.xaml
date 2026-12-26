@@ -36,18 +36,7 @@
 		              Name="ActivitiesMenu">
 					<MenuItem />
 				</MenuItem>
-                <MenuItem Style="{StaticResource CairoMenuItemCairoMenuStyle}"
-                          Name="CairoMenu"
-						  SubmenuOpened="CairoMenu_Opened">
-                    <MenuItem.Header>
-                        <Image Name="MenuIcon"
-                               Source="{DynamicResource MenuIcon}"
-                               Width="38"
-                               Height="22" />
-                    </MenuItem.Header>
-					<MenuItem />
-                </MenuItem>
-                <MenuItem Header="{Binding Path=(l10n:DisplayString.sProgramsMenu)}"
+				<MenuItem Header="{Binding Path=(l10n:DisplayString.sProgramsMenu)}"
                           Name="ProgramsMenu"
                           AllowDrop="True"
                           Drop="ProgramsMenu_Drop"
@@ -77,6 +66,20 @@
                     HorizontalAlignment="Right"
                     x:Name="MenuExtrasHost"
                     Margin="0,0,0,0">
+            <Menu Style="{StaticResource CairoMenuBarMainContainerStyle}"
+                  x:Name="CairoMenuHost">
+                <MenuItem Style="{StaticResource CairoMenuItemCairoMenuStyle}"
+                          Name="CairoMenu"
+                          SubmenuOpened="CairoMenu_Opened">
+                    <MenuItem.Header>
+                        <Image Name="MenuIcon"
+                               Source="{DynamicResource MenuIcon}"
+                               Width="38"
+                               Height="22" />
+                    </MenuItem.Header>
+                    <MenuItem />
+                </MenuItem>
+            </Menu>
         </StackPanel>
         <!-- Last item added to DockPanel fills the remaining space! -->
         <control:StacksContainer x:Name="stacksContainer" />

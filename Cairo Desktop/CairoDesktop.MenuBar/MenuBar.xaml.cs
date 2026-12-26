@@ -113,6 +113,22 @@ namespace CairoDesktop.MenuBar
                     ShellLogger.Error($"Unable to start UserControl menu bar extension due to exception in {ex.TargetSite?.Module}: {ex.Message}");
                 }
             }
+
+            PositionCairoMenuAfterClock();
+        }
+
+        private void PositionCairoMenuAfterClock()
+        {
+            MenuExtrasHost.Children.Remove(CairoMenuHost);
+
+            var clockControl = MenuExtrasHost.Children
+                .OfType<FrameworkElement>()
+                .FirstOrDefault(child => child.Name == "ClockControl");
+            var insertIndex = clockControl == null
+                ? MenuExtrasHost.Children.Count
+                : MenuExtrasHost.Children.IndexOf(clockControl) + 1;
+
+            MenuExtrasHost.Children.Insert(insertIndex, CairoMenuHost);
         }
 
         private void ActivitiesView_Opened(object sender, RoutedEventArgs e)
@@ -133,10 +149,10 @@ namespace CairoDesktop.MenuBar
 
         private void StopMenuBarExtensions()
         {
-            MenuExtrasHost.Children.Clear();
-
             foreach (var extra in _loadedMenuExtras)
             {
+                MenuExtrasHost.Children.Remove(extra.Value);
+
                 try
                 {
                     extra.Key.StopControl(this, extra.Value);
