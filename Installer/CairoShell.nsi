@@ -115,7 +115,7 @@ Section "$(SECT_cairo)" cairo
   
   ; Put file there
   DetailPrint "Installing Cairo files"
-  File /r "..\Cairo Desktop\Cairo Desktop\bin\Release\${NETTARGET}\publish-${ARCNAME}\"
+  File /r "..\Cairo Desktop\Cairo Desktop\bin\${ARCNAME}\Release\${NETTARGET}\win-${ARCNAME}\"
 
   ; Start menu shortcuts
   CreateShortcut "$SMPROGRAMS\Cairo Desktop.lnk" "$INSTDIR\CairoDesktop.exe"
