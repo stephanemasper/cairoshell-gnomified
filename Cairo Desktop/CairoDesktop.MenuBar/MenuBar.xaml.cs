@@ -92,7 +92,7 @@ namespace CairoDesktop.MenuBar
 
         private void setupPlacesMenu()
         {
-            PlacesMenu.Visibility = Visibility.Collapsed;
+            PlacesMenu.Visibility = _settings.EnablePlacesMenu ? Visibility.Visible : Visibility.Collapsed;
         }
 
         private void SetupMenuBarExtensions()

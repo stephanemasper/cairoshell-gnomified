@@ -74,19 +74,6 @@
                     DockPanel.Dock="Right"
                     VerticalAlignment="Top"
                     Height="24"
-					HorizontalAlignment="Center"
-                    x:Name="MenuClock"
-                    Margin="0,0,0,0">
-			    <MenuItem Header="{Binding Path=(l10n:DisplayString.sPlacesMenu)}"
-			      Name="Clock"
-			      TextBlock.FontWeight="SemiBold">
-				    <MenuItem />
-			</MenuItem>
-		</StackPanel>
-        <StackPanel Orientation="Horizontal"
-                    DockPanel.Dock="Right"
-                    VerticalAlignment="Top"
-                    Height="24"
                     HorizontalAlignment="Right"
                     x:Name="MenuExtrasHost"
                     Margin="0,0,0,0">
